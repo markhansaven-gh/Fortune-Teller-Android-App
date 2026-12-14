@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Fortune Teller</string>
+    <string name="app_wordmark">Fortune Teller</string>
+    <string name="ask_heading">Ask the cards</string>
+    <string name="question_label">Your question</string>
+    <string name="question_hint">What’s on your mind?</string>
+    <string name="tell_fortune">Tell my fortune</string>
+    <string name="reading_heading">Your reading</string>
+    <string name="another_question">Ask another question</string>
+    <string name="art_description">Watercolor illustration of %1$s</string>
+    <string name="card_sun_title">The Sun</string>
+    <string name="card_sun_message">Look for what’s going right. A little optimism can make the next step easier.</string>
+    <string name="card_sun_art">a golden sun</string>
+    <string name="card_clouds_title">The Clouds</string>
+    <string name="card_clouds_message">Let the dust settle. The answer may be clearer when you give it time.</string>
+    <string name="card_clouds_art">lavender clouds</string>
+    <string name="card_passion_title">The Flame</string>
+    <string name="card_passion_message">Follow what holds your interest, even when nobody is watching.</string>
+    <string name="card_passion_art">a coral flame</string>
+    <string name="card_moon_title">The Moon</string>
+    <string name="card_moon_message">Give yourself a quiet moment. Notice which answer you keep coming back to.</string>
+    <string name="card_moon_art">a violet crescent moon</string>
+    <string name="card_star_title">The Star</string>
+    <string name="card_star_message">Pick one thing to aim for. Even a small step in that direction counts.</string>
+    <string name="card_star_art">an eight-pointed golden star</string>
+    <string name="card_key_title">The Key</string>
+    <string name="card_key_message">Try the option you’ve been overlooking. It might open a door you thought was closed.</string>
+    <string name="card_key_art">a golden key</string>
+    <string name="card_seed_title">The Sprout</string>
+    <string name="card_seed_message">Start with something manageable. Give it attention and see what grows.</string>
+    <string name="card_seed_art">a green seedling</string>
+    <string name="card_wave_title">The Wave</string>
+    <string name="card_wave_message">Make room for a change of plans. You can adjust without giving up what matters.</string>
+    <string name="card_wave_art">a curling blue wave</string>
+</resources>

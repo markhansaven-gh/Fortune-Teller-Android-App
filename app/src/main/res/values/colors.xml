@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="night">#100B1B</color>
+    <color name="ink">#24152F</color>
+    <color name="ivory">#FFF3E5</color>
+    <color name="muted_lilac">#DBCEE9</color>
+    <color name="champagne">#F7D9A3</color>
+    <color name="panel_border">#685078</color>
+    <color name="field_border">#9275A8</color>
+    <color name="field_fill">#21172E</color>
+</resources>
